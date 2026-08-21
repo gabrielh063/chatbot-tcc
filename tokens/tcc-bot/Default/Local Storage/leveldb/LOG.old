@@ -1,0 +1,9 @@
+2026/07/02-09:12:53.494 2052 Reusing MANIFEST /home/gabriel/Documents/SIS-main/chatbotTC/tokens/tcc-bot/Default/Local Storage/leveldb/MANIFEST-000001
+2026/07/02-09:12:53.506 2052 Recovering log #7
+2026/07/02-09:12:53.508 2052 Reusing old log /home/gabriel/Documents/SIS-main/chatbotTC/tokens/tcc-bot/Default/Local Storage/leveldb/000007.log 
+2026/07/02-09:13:53.513 2055 Level-0 table #11: started
+2026/07/02-09:13:53.516 2055 Level-0 table #11: 17355 bytes OK
+2026/07/02-09:13:53.517 2055 Delete type=0 #7
+2026/07/02-09:31:54.352 2052 Level-0 table #13: started
+2026/07/02-09:31:54.358 2052 Level-0 table #13: 19305 bytes OK
+2026/07/02-09:31:54.361 2052 Delete type=0 #10

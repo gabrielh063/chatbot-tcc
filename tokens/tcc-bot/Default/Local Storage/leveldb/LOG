@@ -1,0 +1,6 @@
+2026/07/23-11:25:19.640 16bf Reusing MANIFEST /home/gabriel/Documents/SIS-main/chatbotTC/tokens/tcc-bot/Default/Local Storage/leveldb/MANIFEST-000001
+2026/07/23-11:25:19.648 16bf Recovering log #12
+2026/07/23-11:25:19.649 16bf Reusing old log /home/gabriel/Documents/SIS-main/chatbotTC/tokens/tcc-bot/Default/Local Storage/leveldb/000012.log 
+2026/07/23-11:26:19.656 16bf Level-0 table #16: started
+2026/07/23-11:26:19.659 16bf Level-0 table #16: 23119 bytes OK
+2026/07/23-11:26:19.662 16bf Delete type=0 #12
